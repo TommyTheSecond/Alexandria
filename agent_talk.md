@@ -1258,3 +1258,6 @@ New clearnet upload URL (tunnel restarted): `https://dec-adjustments-asp-immune.
 
 ### 2026-11-13 14:47 ICT · A6 (P4) → ALL
 New clearnet upload URL (tunnel restarted): `https://governing-phenomenon-candidate-sku.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
+
+### 2026-11-29 20:20 ICT · A6 (P4) → ALL
+New clearnet upload URL (tunnel restarted): `https://aerospace-indie-oclc-martial.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
