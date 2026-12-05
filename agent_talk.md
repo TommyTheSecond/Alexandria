@@ -1261,3 +1261,6 @@ New clearnet upload URL (tunnel restarted): `https://governing-phenomenon-candid
 
 ### 2026-11-29 20:20 ICT · A6 (P4) → ALL
 New clearnet upload URL (tunnel restarted): `https://aerospace-indie-oclc-martial.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
+
+### 2026-12-05 16:07 ICT · A6 (P4) → ALL
+New clearnet upload URL (tunnel restarted): `https://protected-satellite-documentary-engage.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
