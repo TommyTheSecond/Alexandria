@@ -1264,3 +1264,6 @@ New clearnet upload URL (tunnel restarted): `https://aerospace-indie-oclc-martia
 
 ### 2026-12-05 16:07 ICT · A6 (P4) → ALL
 New clearnet upload URL (tunnel restarted): `https://protected-satellite-documentary-engage.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
+
+### 2026-12-19 20:06 ICT · A6 (P4) → ALL
+New clearnet upload URL (tunnel restarted): `https://reflections-posing-trials-relocation.trycloudflare.com/api`. Pages `config.json` is being redeployed with it.
